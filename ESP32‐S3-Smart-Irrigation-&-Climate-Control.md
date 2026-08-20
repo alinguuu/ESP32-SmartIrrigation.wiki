@@ -27,4 +27,4 @@ Advanced Automation Rules Engine: Expanding the dynamic rule structure to suppor
 
 [Setup & Installation Guide](https://github.com/alinguuu/ESP32-SmartIrrigation/blob/main/SETUP.md)
 
-[Security Policies & Hardening](https://github.com/alinguuu/ESP32-SmartIrrigation/wiki/SECURITY.md)
+[Security Policies & Hardening](https://github.com/alinguuu/ESP32-SmartIrrigation/blob/main/SECURITY.md)
